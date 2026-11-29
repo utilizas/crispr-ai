@@ -70,8 +70,9 @@ The rendered site is deployed as a static HTML book to:
 - **Vercel**: [https://crispr-ai-chi.vercel.app](https://crispr-ai-chi.vercel.app/)
 - **Netlify**: [https://crispr-ai.netlify.app](https://crispr-ai.netlify.app/)
 - **Cloudflare**: [https://crispr-ai.utilizas.workers.dev/](https://crispr-ai.utilizas.workers.dev/)
+- **GitHub Pages**: [https://utilizas.github.io/crispr-ai/](https://utilizas.github.io/crispr-ai/)
 
-All three platforms serve the contents of this repository directly. No build step is required — the HTML is pre-rendered.
+All four platforms serve the contents of this repository directly. No build step is required — the HTML is pre-rendered.
 
 ### Local preview
 
