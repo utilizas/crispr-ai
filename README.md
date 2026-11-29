@@ -2,6 +2,9 @@
 
 **Technical Frontiers, Therapeutic Applications, and Sociotechnical Governance**
 
+**Miguel Moreno-Muñoz** · Universidad de Granada  
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0002--0746--9587-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0746-9587)
+
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.19136685.svg)](https://doi.org/10.5281/zenodo.19136685)
 [![Deploy: Vercel](https://img.shields.io/badge/deploy-Vercel-black?logo=vercel)](https://crispr-ai-chi.vercel.app/)
@@ -10,24 +13,13 @@
 
 ---
 
-<details>
-<summary><strong>Cover</strong></summary>
-<br>
-<p align="center">
-  <img src="og-cover.png" alt="Monograph cover" width="400">
-</p>
-<p align="center"><em>Cover generated with Perplexity; final selection by the author.</em></p>
-</details>
-
----
-
 ## Overview
 
 This repository contains the **rendered HTML output** of an academic monograph examining the convergence of CRISPR-based genome editing and artificial intelligence — from molecular mechanism to clinical application to sociotechnical governance.
 
-The monograph (~58,000 words, 384+ bibliographic entries) was authored by Miguel Moreno at the Universidad de Granada as a contribution to several active Horizon Europe and nationally funded research programmes. It is structured as a [Quarto Book](https://quarto.org/docs/books/) rendered to HTML.
+The monograph (~58,000 words, 384+ bibliographic entries) was authored by Miguel Moreno-Muñoz at the Universidad de Granada as a contribution to several active Horizon Europe and nationally funded research programmes. It is structured as a [Quarto Book](https://quarto.org/docs/books/) rendered to HTML.
 
-> **Note on repository contents.** This repository hosts the **pre-rendered site** (the `_output/` build artefact) for static deployment. It does not include the Quarto source files (`.qmd`), R code, or bibliography sources used during authoring. The archival package — including `.bib` file — is deposited on [Zenodo](https://doi.org/10.5281/zenodo.19136685).
+> **Note on repository contents.** This repository hosts the **pre-rendered site** (the `_output/` build artefact) for static deployment. It does not include the Quarto source files (`.qmd`) or the R code used during authoring; the bibliography is provided as `references.bib`. The archival package is deposited on [Zenodo](https://doi.org/10.5281/zenodo.19136685).
 
 ---
 
@@ -71,7 +63,7 @@ The rendered site is deployed as a static HTML book to:
 - **Netlify**: [https://crispr-ai.netlify.app](https://crispr-ai.netlify.app/)
 - **Cloudflare**: [https://crispr-ai.utilizas.workers.dev/](https://crispr-ai.utilizas.workers.dev/)
 
-Both platforms serve the contents of this repository directly. No build step is required — the HTML is pre-rendered.
+All three platforms serve the contents of this repository directly. No build step is required — the HTML is pre-rendered.
 
 ### Local preview
 
@@ -106,11 +98,11 @@ The work also connects to the **EARLYSCAN** cluster (PREDI-LYNCH + SHIELD + DISA
 
 ## Authorship and methodology
 
-**Author of record**: Miguel Moreno · Universidad de Granada · [ORCID 0000-0002-0746-9587](https://orcid.org/0000-0002-0746-9587)
+**Author of record**: Miguel Moreno-Muñoz · Universidad de Granada · [ORCID 0000-0002-0746-9587](https://orcid.org/0000-0002-0746-9587)
 
 This monograph was produced through a **hybrid human–AI collaboration**, documented transparently in the preface. The division of labour was as follows:
 
-- **Conceptual direction, STS/bioethics framework, editorial decisions, and final validation**: Miguel Moreno (UGR).
+- **Conceptual direction, STS/bioethics framework, editorial decisions, and final validation**: Miguel Moreno-Muñoz (UGR).
 - **Practical recommendations for experimental verification of CRISPR systems (Part I), identification of preprints and grey literature**: predoctoral collaborators with direct laboratory experience in biomedical CRISPR applications.
 - **Literature synthesis, argumentative architecture, academic prose drafting (British English), R/ggplot2 code generation, bibliography construction, and longitudinal document coherence**: Claude (Anthropic; models: Claude Sonnet 4.6 and Claude Opus 4.6).
 
@@ -122,25 +114,22 @@ The methodology is described in full in the monograph's preface. The use of AI a
 
 ## Citation
 
+> Moreno-Muñoz, M. (2026). *CRISPR systems and artificial intelligence: Technical frontiers, therapeutic applications, and sociotechnical governance*. Zenodo. https://doi.org/10.5281/zenodo.19136685
+
 ```bibtex
-@book{moreno2026crispr,
-  author    = {Moreno, Miguel},
+@book{morenomunoz2026crispr,
+  author    = {Moreno-Mu{\~n}oz, Miguel},
   title     = {{CRISPR Systems and Artificial Intelligence: Technical Frontiers, Therapeutic Applications, and Sociotechnical Governance}},
   year      = {2026},
-  publisher = {Universidad de Granada},
+  month     = mar,
+  publisher = {Zenodo},
   doi       = {10.5281/zenodo.19136685},
-  url       = {https://crispr-ai-chi.vercel.app/},
+  url       = {https://doi.org/10.5281/zenodo.19136685},
   note      = {Quarto Book, HTML edition}
 }
 ```
 
----
-
-## Licence
-
-This work is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).
-
-You are free to share and adapt this material for non-commercial purposes, provided you give appropriate credit, indicate any changes made, and distribute derivative works under the same licence.
+A machine-readable citation is also available via **Cite this repository** (generated from `CITATION.cff`).
 
 ---
 
@@ -151,3 +140,12 @@ The complete project archive — including `references.bib` and rendered outputs
 > **DOI**: [10.5281/zenodo.19136685](https://doi.org/10.5281/zenodo.19136685)
 
 The Zenodo deposit constitutes the version of record for archival and reproducibility purposes.
+
+---
+
+## Licence
+
+This work is licensed under [Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International (CC BY-NC-SA 4.0)](https://creativecommons.org/licenses/by-nc-sa/4.0/).  
+You are free to share and adapt this material for non-commercial purposes, provided you give appropriate credit, indicate any changes made, and distribute derivative works under the same licence.  
+
+© 2026 Miguel Moreno-Muñoz. 
