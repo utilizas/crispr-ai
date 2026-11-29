@@ -11,6 +11,14 @@
 [![Deploy: Netlify](https://img.shields.io/badge/deploy-Netlify-00C7B7?logo=netlify)](https://crispr-ai.netlify.app/)
 [![Deploy: Cloudflare](https://img.shields.io/badge/Cloudflare-crispr--ai-F38020?logo=cloudflare)](https://crispr-ai.utilizas.workers.dev/)
 
+<details>
+<summary><strong>Cover</strong></summary>
+<br>
+<p align="center">
+  <img src="og-cover.png" alt="Monograph cover" width="400">
+</p>
+</details>
+
 ---
 
 ## Overview
