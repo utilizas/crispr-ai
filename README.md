@@ -1,6 +1,6 @@
 # CRISPR Systems and Artificial Intelligence
 
-**Technical Frontiers, Therapeutic Applications, and Sociotechnical Governance**
+## Technical Frontiers, Therapeutic Applications, and Sociotechnical Governance
 
 **Miguel Moreno-Muñoz** · University of Granada  
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--0746--9587-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0746-9587)
