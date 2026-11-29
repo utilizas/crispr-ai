@@ -14,7 +14,7 @@
 <details>
 <summary><strong>Cover</strong></summary>
 <br>
-<p align="center">
+<p align="left">
   <img src="og-cover.png" alt="Monograph cover" width="400">
 </p>
 </details>
