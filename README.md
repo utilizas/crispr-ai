@@ -2,7 +2,7 @@
 
 **Technical Frontiers, Therapeutic Applications, and Sociotechnical Governance**
 
-**Miguel Moreno-Muñoz** · Universidad de Granada  
+**Miguel Moreno-Muñoz** · University of Granada  
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0002--0746--9587-a6ce39?logo=orcid&logoColor=white)](https://orcid.org/0000-0002-0746-9587)
 
 [![License: CC BY-NC-SA 4.0](https://img.shields.io/badge/License-CC%20BY--NC--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-nc-sa/4.0/)
